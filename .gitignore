@@ -1,0 +1,40 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+
+# Live telemetry & generated logs
+telemetry_stream.jsonl
+*.log
+
+# Large public battery datasets (don't push raw GBs to GitHub)
+data/raw/
+*.mat
+*.zip
+
+# Trained model binaries (optional — remove if you want small .pkl files tracked)
+*.pkl
+*.joblib
+*.h5
+*.pt
+
+# PlatformIO / Arduino build artifacts
+.pio/
+build/
+
+# IDE & OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Secrets / local environment variables
+.env
