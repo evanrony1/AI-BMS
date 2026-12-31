@@ -1,4 +1,4 @@
-# HeliosGuard AI-BMS (SANGAM'27 PS-03)
+#AI-BMS (SANGAM'27 PS-03)
 
 **AI-Assisted Battery Management System for Small Satellites** — a hardware-in-the-loop (HIL) prototype and telemetry intelligence pipeline built for **SANGAM'27 Problem Statement PS-03 (XDLINX Space Labs)**.
 
